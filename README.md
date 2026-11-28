@@ -182,3 +182,7 @@ Highlights:
 git clone https://github.com/your-username/AI_Activities.git
 cd AI_Activities
 pip install -r requirements.txt
+
+## Roboflow credentials
+
+Dataset download cells read `ROBOFLOW_API_KEY` from the environment, or ask for it using a hidden prompt. Use your own authorized Roboflow key. Do not paste keys into notebook source, saved outputs, screenshots, or commits.
